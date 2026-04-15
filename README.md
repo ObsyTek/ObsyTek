@@ -1,5 +1,5 @@
-## Hi there 👋
-
+## Hello There 👋
+🌱 I'm a curious creature trying random stuff. I like to learn but also lose interest easily, I come and go on my various projects and eventualy I'll finish one.
 <!--
 **ObsyTek/ObsyTek** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 

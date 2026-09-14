@@ -1,5 +1,8 @@
 ## Hello There 👋
 🌱 I'm a curious creature trying random stuff. I like to learn but also lose interest easily, I come and go on my various projects and eventualy I'll finish one.
+
+### Currently Working On
+[<img src="https://github.com/ObsyTek/Dark-Flowery-GUI/blob/d488a5a8e9866c8d8a26e2e671e2c3b3917b139e/Project%20Images/Icon.png" alt="Dark Flowery GUI" width="100" height="100">](https://github.com/ObsyTek/Dark-Flowery-GUI)
 <!--
 **ObsyTek/ObsyTek** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
